@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jfuix.github.io/SJPortfolio/">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Barlow+Condensed:wght@700;800;900&family=Inter+Tight:wght@500;600;700;800&family=Instrument+Serif:ital@0;1&family=Allura&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=d041e036">
+<link rel="stylesheet" href="styles.css?v=heyyali-card-01">
 </head>
 <body id="top">
 <header class="w"><nav><a class="logo" href="#top" aria-label="Seren — refresh page">seren<b>✳︎</b></a><div class="nl"><a href="#work">Selected work</a><a href="#what">What we do</a><a href="#approach">The approach</a></div><a class="btn" href="#contact">Let’s talk growth ↗</a></nav></header>
@@ -98,12 +98,48 @@
 <details><summary>Can you guarantee the same results for my brand?</summary><p>No one can promise identical results. We can promise a clear plan, honest reporting and steady testing.</p></details></div></div></section>
 
 <section id="contact" class="cta"><div class="w g"><div><p class="tag" style="color:#f2b8a2">Your next chapter starts here</p><h2>Ready for your next big thing?</h2><p style="max-width:300px;margin-top:24px">Tell us what you do and what you want to grow. Let’s build a plan that fits your business.</p><details class="contact-reveal"><summary>CONTACT NOW <span aria-hidden="true">+</span></summary><div class="contact-reveal-links"><a href="mailto:serenj.business@gmail.com">serenj.business@gmail.com ↗</a><a href="https://wa.me/18202008747" target="_blank" rel="noopener noreferrer">Chat on WhatsApp · +1 820 200 8747 ↗</a></div></details></div>
-<form class="fm" id="enquiry-form"><label>Your name *<input id="n" autocomplete="name" required placeholder="Let’s get acquainted"></label><label>Your email *<input id="e" type="email" autocomplete="email" required placeholder="you@yourbrand.com"></label>
-<label class="f">Phone / WhatsApp (optional)<input id="phone" type="tel" autocomplete="tel" placeholder="+1 234 567 8900"></label>
-<label class="f">Business / website<input id="b" placeholder="Tell us who you are"></label>
-<label class="f">What can we help with?<select id="s"><option>Let’s figure it out together</option><option>Social &amp; content</option><option>Paid advertising</option><option>SEO &amp; websites</option><option>Strategy &amp; automation</option></select></label>
-<label class="f">What do you want to achieve? *<textarea id="m" required rows="3" placeholder="Your goals, your challenge, your dream project…"></textarea></label>
-<button class="btn" id="go" type="submit">Let’s get started <span>↗</span></button><small class="f" style="grid-column:1/-1;font-size:11px;color:#555">Opens a ready to send enquiry in your email app.</small></form></div></section>
+<form class="fm enquiry-card" id="enquiry-form" novalidate>
+  <div class="enquiry-card-top">
+    <p class="enquiry-eyebrow">A QUICK HELLO · 3 QUESTIONS</p>
+    <div class="enquiry-progress" aria-label="Question 1 of 3"><span class="is-active"></span><span></span><span></span></div>
+  </div>
+  <section class="enquiry-step" data-step="0" aria-labelledby="enquiry-title-1">
+    <p class="enquiry-count">01 / WHAT YOU NEED</p>
+    <h3 id="enquiry-title-1" tabindex="-1">What would you like help with?</h3>
+    <p class="enquiry-hint">Choose the service that best matches your project.</p>
+    <div class="enquiry-options">
+      <label class="enquiry-option"><input type="radio" name="service" value="Website Design & Development"><span>Website Design & Development <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="service" value="Social Media Marketing"><span>Social Media Marketing <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="service" value="Graphic Design"><span>Graphic Design <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="service" value="Custom Software"><span>Custom Software <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="service" value="Something else"><span>Something else <b>↗</b></span></label>
+    </div>
+    <div class="enquiry-actions"><span></span><button class="btn enquiry-next" type="button">Continue <span>↗</span></button></div>
+  </section>
+  <section class="enquiry-step" data-step="1" aria-labelledby="enquiry-title-2" hidden>
+    <p class="enquiry-count">02 / PROJECT STAGE</p>
+    <h3 id="enquiry-title-2" tabindex="-1">What stage is your project at?</h3>
+    <p class="enquiry-hint">This gives us a little context before we get in touch.</p>
+    <div class="enquiry-options">
+      <label class="enquiry-option"><input type="radio" name="stage" value="Just exploring"><span>Just exploring <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="stage" value="Ready to get started"><span>Ready to get started <b>↗</b></span></label>
+      <label class="enquiry-option"><input type="radio" name="stage" value="Have an existing project"><span>I have an existing project <b>↗</b></span></label>
+    </div>
+    <div class="enquiry-actions"><button class="enquiry-back" type="button">← Back</button><button class="btn enquiry-next" type="button">Continue <span>↗</span></button></div>
+  </section>
+  <section class="enquiry-step" data-step="2" aria-labelledby="enquiry-title-3" hidden>
+    <p class="enquiry-count">03 / SAY HELLO</p>
+    <h3 id="enquiry-title-3" tabindex="-1">Where can we reach you?</h3>
+    <p class="enquiry-hint">Leave your name and WhatsApp number. We’ll take it from there.</p>
+    <div class="enquiry-fields">
+      <label>Your name *<input id="enquiry-name" name="name" autocomplete="name" required placeholder="Your name"></label>
+      <label>WhatsApp number *<input id="enquiry-whatsapp" name="whatsapp" type="tel" autocomplete="tel" required placeholder="+1 234 567 8900"></label>
+    </div>
+    <div class="enquiry-actions"><button class="enquiry-back" type="button">← Back</button><button class="btn enquiry-submit" type="submit">Continue on WhatsApp <span>↗</span></button></div>
+    <p class="enquiry-privacy">WhatsApp will open with your answers ready to send. You’ll review the message and press Send.</p>
+  </section>
+  <p class="enquiry-error" role="alert" aria-live="polite"></p>
+</form></div></section>
 </main>
 <footer><div class="w"><a class="logo" href="#top" aria-label="Seren — refresh page">seren<b style="color:var(--hot)">✳︎</b></a><span>© 2026 <a href="#top">Seren</a>. Thoughtful marketing. Meaningful growth.</span><a href="#work">Selected work ↗</a><a href="mailto:serenj.business@gmail.com">Say hello ↗</a><a href="#top">Back to top ↑</a></div></footer>
 <a class="floating-project-cta" href="https://wa.me/18202008747?text=Hi%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" aria-label="Let’s collaborate — chat on WhatsApp"><span>LET’S COLLABORATE</span><i aria-hidden="true">↗</i></a>
