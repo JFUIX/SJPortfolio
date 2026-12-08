@@ -1169,26 +1169,14 @@ img,svg{max-width:100%}
 @media(max-width:380px){.sx-stage .sx-growth{top:20%!important}}
 
 
+
 /* Accessible colour overrides: dark theme */
 :root[data-theme="dark"]{
   --bg:#151515;--ink:#f4f0ea;--mut:#c4bdb5;--line:#48423d;--card:#222;
   --dk:#0d0d0d;--dkt:#f7f3ed;color-scheme:dark;
 }
-@media(prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#151515;--ink:#f4f0ea;--mut:#c4bdb5;--line:#48423d;--card:#222;
-    --dk:#0d0d0d;--dkt:#f7f3ed;color-scheme:dark;
-  }
-}
 :root[data-theme="dark"] html,
-:root[data-theme="dark"] body,
-@media(prefers-color-scheme:dark){
-  html,body{background:#151515;color:#f4f0ea}
-}
-:root[data-theme="dark"] body,
-@media(prefers-color-scheme:dark){
-  body{background:#151515;color:#f4f0ea}
-}
+:root[data-theme="dark"] body{background:#151515;color:#f4f0ea}
 :root[data-theme="dark"] .tag,
 :root[data-theme="dark"] .top p,
 :root[data-theme="dark"] .app p,
@@ -1228,10 +1216,13 @@ img,svg{max-width:100%}
 :root[data-theme="dark"] .steps>div:nth-child(4) h3,
 :root[data-theme="dark"] .steps>div:nth-child(4) p,
 :root[data-theme="dark"] .steps>div:nth-child(4) small{color:#171717!important}
-:root[data-theme="dark"] .case-details>div b{color:#fff!important}
+:root[data-theme="dark"] .case-details>div b,
 :root[data-theme="dark"] .case-cta{color:#fff!important}
 :root[data-theme="dark"] .app .mk{color:#fff!important}
 @media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#151515;--ink:#f4f0ea;--mut:#c4bdb5;--line:#48423d;--card:#222;--dk:#0d0d0d;--dkt:#f7f3ed;color-scheme:dark}
+  :root:not([data-theme="light"]) html,
+  :root:not([data-theme="light"]) body{background:#151515;color:#f4f0ea}
   :root:not([data-theme="light"]) .tag,
   :root:not([data-theme="light"]) .top p,
   :root:not([data-theme="light"]) .app p,
@@ -1271,7 +1262,7 @@ img,svg{max-width:100%}
   :root:not([data-theme="light"]) .steps>div:nth-child(4) h3,
   :root:not([data-theme="light"]) .steps>div:nth-child(4) p,
   :root:not([data-theme="light"]) .steps>div:nth-child(4) small{color:#171717!important}
-  :root:not([data-theme="light"]) .case-details>div b{color:#fff!important}
+  :root:not([data-theme="light"]) .case-details>div b,
   :root:not([data-theme="light"]) .case-cta{color:#fff!important}
   :root:not([data-theme="light"]) .app .mk{color:#fff!important}
 }
