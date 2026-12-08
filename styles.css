@@ -1167,3 +1167,99 @@ img,svg{max-width:100%}
 @media(min-width:761px) and (max-width:1100px){.sx-stage .sx-growth{top:5%!important}}
 @media(max-width:760px){.sx-stage .sx-growth{top:18%!important}}
 @media(max-width:380px){.sx-stage .sx-growth{top:20%!important}}
+
+
+/* Theme contrast repair: keep editorial text readable in both themes. */
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f2efe9;--ink:#171717;--mut:#4b4844;--line:#c8c4be;
+}
+:root[data-theme="light"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="light"] .top p,
+:root[data-theme="light"] .app p,
+:root[data-theme="light"] .steps p,
+:root[data-theme="light"] .nums span,
+:root[data-theme="light"] details p,
+:root[data-theme="light"] .case-body p,
+:root[data-theme="light"] .case-tile-body p,
+:root[data-theme="light"] .case-details>div{color:#333}
+:root[data-theme="light"] .case-feature,
+:root[data-theme="light"] .case-tile{color:#171717}
+
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#171717;--ink:#f5f1e9;--mut:#c5bfb8;--line:#5b5753;
+  --card:#242424;--pur:#8fb0ff;--dk:#101010;--dkt:#fff;
+}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] .top p,
+:root[data-theme="dark"] .app p,
+:root[data-theme="dark"] .steps p,
+:root[data-theme="dark"] .nums span,
+:root[data-theme="dark"] details p,
+:root[data-theme="dark"] .case-body p,
+:root[data-theme="dark"] .case-tile-body p,
+:root[data-theme="dark"] .case-details>div,
+:root[data-theme="dark"] .case-metrics span,
+:root[data-theme="dark"] .case-inline-stat span,
+:root[data-theme="dark"] .testimonial-disclosure{color:#d0cbc3!important}
+:root[data-theme="dark"] .case-feature,
+:root[data-theme="dark"] .case-tile{color:#f5f1e9!important}
+:root[data-theme="dark"] .case-body h3,
+:root[data-theme="dark"] .case-tile h3,
+:root[data-theme="dark"] .case-details>div b{color:#f5f1e9!important}
+:root[data-theme="dark"] .case-feature,
+:root[data-theme="dark"] .case-tile,
+:root[data-theme="dark"] .case-details,
+:root[data-theme="dark"] .case-metrics{border-color:#5b5753!important}
+:root[data-theme="dark"] .steps>div{border-color:#5b5753}
+:root[data-theme="dark"] .steps>div p{color:#f5f1e9!important}
+:root[data-theme="dark"] .steps>div small{color:#a9c2ff!important}
+:root[data-theme="dark"] .steps>div:nth-child(2) small{color:#171717!important}
+:root[data-theme="dark"] .steps>div:nth-child(4) small{color:#171717!important}
+:root[data-theme="dark"] .service-strip{background:#171717!important;color:#f5f1e9!important;border-color:#5b5753!important}
+:root[data-theme="dark"] .service-strip-inner span{color:#f5f1e9!important}
+:root[data-theme="dark"] .tag{color:#d0cbc3}
+:root[data-theme="dark"] .case-studies .tag{color:#d0cbc3!important}
+:root[data-theme="dark"] .testimonial-section{color:#f5f1e9}
+:root[data-theme="dark"] .testimonial-disclosure{color:#d0cbc3!important}
+
+/* Respect the operating-system dark preference unless the visitor chose light. */
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#171717;--ink:#f5f1e9;--mut:#c5bfb8;--line:#5b5753;
+    --card:#242424;--pur:#8fb0ff;--dk:#101010;--dkt:#fff;
+  }
+  :root:not([data-theme="light"]) body{background:var(--bg);color:var(--ink)}
+  :root:not([data-theme="light"]) .top p,
+  :root:not([data-theme="light"]) .app p,
+  :root:not([data-theme="light"]) .steps p,
+  :root:not([data-theme="light"]) .nums span,
+  :root:not([data-theme="light"]) details p,
+  :root:not([data-theme="light"]) .case-body p,
+  :root:not([data-theme="light"]) .case-tile-body p,
+  :root:not([data-theme="light"]) .case-details>div,
+  :root:not([data-theme="light"]) .case-metrics span,
+  :root:not([data-theme="light"]) .case-inline-stat span,
+  :root:not([data-theme="light"]) .testimonial-disclosure{color:#d0cbc3!important}
+  :root:not([data-theme="light"]) .case-feature,
+  :root:not([data-theme="light"]) .case-tile{color:#f5f1e9!important}
+  :root:not([data-theme="light"]) .case-body h3,
+  :root:not([data-theme="light"]) .case-tile h3,
+  :root:not([data-theme="light"]) .case-details>div b{color:#f5f1e9!important}
+  :root:not([data-theme="light"]) .case-feature,
+  :root:not([data-theme="light"]) .case-tile,
+  :root:not([data-theme="light"]) .case-details,
+  :root:not([data-theme="light"]) .case-metrics,
+  :root:not([data-theme="light"]) .steps>div{border-color:#5b5753!important}
+  :root:not([data-theme="light"]) .steps>div p{color:#f5f1e9!important}
+  :root:not([data-theme="light"]) .steps>div small{color:#a9c2ff!important}
+  :root:not([data-theme="light"]) .steps>div:nth-child(2) small,
+  :root:not([data-theme="light"]) .steps>div:nth-child(4) small{color:#171717!important}
+  :root:not([data-theme="light"]) .service-strip{background:#171717!important;color:#f5f1e9!important;border-color:#5b5753!important}
+  :root:not([data-theme="light"]) .service-strip-inner span{color:#f5f1e9!important}
+  :root:not([data-theme="light"]) .tag,
+  :root:not([data-theme="light"]) .case-studies .tag{color:#d0cbc3!important}
+  :root:not([data-theme="light"]) .testimonial-section{color:#f5f1e9}
+}
