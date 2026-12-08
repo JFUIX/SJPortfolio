@@ -1306,3 +1306,21 @@ img,svg{max-width:100%}
 @media(max-width:860px){#contact .w.g{grid-template-columns:minmax(0,1fr)!important}}
 @media(max-width:520px){#contact form#enquiry-form.enquiry-card{padding:22px 18px!important}.enquiry-card .enquiry-card-top{margin-bottom:24px}.enquiry-card .enquiry-actions{align-items:stretch}.enquiry-card .enquiry-actions .btn{min-width:0;flex:1}.enquiry-card .enquiry-step h3{font-size:29px}}
 @media(prefers-reduced-motion:reduce){.enquiry-card .enquiry-option span{transition:none}}
+
+
+/* Compact floating direct-contact cards; the enquiry form remains separate. */
+#contact .contact-float-cards{display:flex;flex-wrap:wrap;align-items:flex-start;gap:10px;margin-top:30px;max-width:460px}
+#contact .contact-float-card{display:flex;flex-direction:column;gap:7px;min-width:0;width:fit-content;max-width:100%;padding:12px 15px;border:1px solid rgba(255,255,255,.34);border-radius:7px;text-decoration:none!important;box-shadow:0 7px 18px rgba(0,0,0,.12);transition:transform .2s ease,box-shadow .2s ease}
+#contact .contact-float-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px rgba(0,0,0,.18)}
+#contact .contact-card-label{font:800 9px/1.2 Inter,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;opacity:.76}
+#contact .contact-float-card>span:last-child{font:600 12px/1.45 Inter,Arial,sans-serif;overflow-wrap:anywhere}
+#contact .contact-float-card b{font-weight:700}
+#contact .contact-email-card{background:#f6f0e7;color:#241b19!important;border-color:#d9c8b9}
+#contact .contact-whatsapp-card{background:#174bc0;color:#fff!important;border-color:#174bc0}
+#contact form#enquiry-form.fm{display:grid!important;visibility:visible!important;opacity:1!important;position:relative!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important;max-width:none!important;height:auto!important;overflow:visible!important;background:#f6f0e7!important;color:#241b19!important;border:2px solid #241b19!important;border-radius:6px!important;padding:clamp(20px,3vw,32px)!important;gap:18px!important}
+#contact form#enquiry-form.fm label{display:grid!important;visibility:visible!important;color:#241b19!important;font-weight:700!important}
+#contact form#enquiry-form.fm label.f{grid-column:1/-1!important}
+#contact form#enquiry-form.fm input,#contact form#enquiry-form.fm select,#contact form#enquiry-form.fm textarea{display:block!important;visibility:visible!important;opacity:1!important;width:100%!important;min-width:0!important;color:#241b19!important;background:#fffaf4!important;border:1px solid #b9aaa0!important;border-radius:3px!important;padding:11px 12px!important}
+#contact form#enquiry-form.fm button{display:flex!important;visibility:visible!important;grid-column:1/-1!important}
+@media(max-width:860px){#contact form#enquiry-form.fm{grid-template-columns:minmax(0,1fr)!important}}
+@media(max-width:520px){#contact .contact-float-cards{gap:8px;margin-top:24px}#contact .contact-float-card{padding:11px 12px}#contact .contact-float-card>span:last-child{font-size:11px}}
