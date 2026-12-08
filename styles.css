@@ -1167,3 +1167,111 @@ img,svg{max-width:100%}
 @media(min-width:761px) and (max-width:1100px){.sx-stage .sx-growth{top:5%!important}}
 @media(max-width:760px){.sx-stage .sx-growth{top:18%!important}}
 @media(max-width:380px){.sx-stage .sx-growth{top:20%!important}}
+
+
+/* Accessible colour overrides: dark theme */
+:root[data-theme="dark"]{
+  --bg:#151515;--ink:#f4f0ea;--mut:#c4bdb5;--line:#48423d;--card:#222;
+  --dk:#0d0d0d;--dkt:#f7f3ed;color-scheme:dark;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#151515;--ink:#f4f0ea;--mut:#c4bdb5;--line:#48423d;--card:#222;
+    --dk:#0d0d0d;--dkt:#f7f3ed;color-scheme:dark;
+  }
+}
+:root[data-theme="dark"] html,
+:root[data-theme="dark"] body,
+@media(prefers-color-scheme:dark){
+  html,body{background:#151515;color:#f4f0ea}
+}
+:root[data-theme="dark"] body,
+@media(prefers-color-scheme:dark){
+  body{background:#151515;color:#f4f0ea}
+}
+:root[data-theme="dark"] .tag,
+:root[data-theme="dark"] .top p,
+:root[data-theme="dark"] .app p,
+:root[data-theme="dark"] .steps p,
+:root[data-theme="dark"] .case-body p,
+:root[data-theme="dark"] .case-tile-body p,
+:root[data-theme="dark"] .case-details>div,
+:root[data-theme="dark"] .case-metrics span,
+:root[data-theme="dark"] .case-inline-stat span,
+:root[data-theme="dark"] .nums span,
+:root[data-theme="dark"] details p,
+:root[data-theme="dark"] .testimonial-disclosure,
+:root[data-theme="dark"] .app strong{color:#d0c9c1!important}
+:root[data-theme="dark"] .app,
+:root[data-theme="dark"] .nums,
+:root[data-theme="dark"] .nums>div,
+:root[data-theme="dark"] .steps,
+:root[data-theme="dark"] .case-metrics,
+:root[data-theme="dark"] .case-details,
+:root[data-theme="dark"] details{border-color:#514a44!important}
+:root[data-theme="dark"] .case-feature,
+:root[data-theme="dark"] .case-tile{color:#f4f0ea!important}
+:root[data-theme="dark"] .case-body h3,
+:root[data-theme="dark"] .case-tile h3,
+:root[data-theme="dark"] #approach h2,
+:root[data-theme="dark"] #approach h2 em,
+:root[data-theme="dark"] .top h2,
+:root[data-theme="dark"] .top h2 em,
+:root[data-theme="dark"] .steps h3,
+:root[data-theme="dark"] summary{color:#f4f0ea}
+:root[data-theme="dark"] .case-visual.home-visual{color:#171717}
+:root[data-theme="dark"] .steps>div:nth-child(2),
+:root[data-theme="dark"] .steps>div:nth-child(4){color:#171717!important}
+:root[data-theme="dark"] .steps>div:nth-child(2) h3,
+:root[data-theme="dark"] .steps>div:nth-child(2) p,
+:root[data-theme="dark"] .steps>div:nth-child(2) small,
+:root[data-theme="dark"] .steps>div:nth-child(4) h3,
+:root[data-theme="dark"] .steps>div:nth-child(4) p,
+:root[data-theme="dark"] .steps>div:nth-child(4) small{color:#171717!important}
+:root[data-theme="dark"] .case-details>div b{color:#fff!important}
+:root[data-theme="dark"] .case-cta{color:#fff!important}
+:root[data-theme="dark"] .app .mk{color:#fff!important}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) .tag,
+  :root:not([data-theme="light"]) .top p,
+  :root:not([data-theme="light"]) .app p,
+  :root:not([data-theme="light"]) .steps p,
+  :root:not([data-theme="light"]) .case-body p,
+  :root:not([data-theme="light"]) .case-tile-body p,
+  :root:not([data-theme="light"]) .case-details>div,
+  :root:not([data-theme="light"]) .case-metrics span,
+  :root:not([data-theme="light"]) .case-inline-stat span,
+  :root:not([data-theme="light"]) .nums span,
+  :root:not([data-theme="light"]) details p,
+  :root:not([data-theme="light"]) .testimonial-disclosure,
+  :root:not([data-theme="light"]) .app strong{color:#d0c9c1!important}
+  :root:not([data-theme="light"]) .app,
+  :root:not([data-theme="light"]) .nums,
+  :root:not([data-theme="light"]) .nums>div,
+  :root:not([data-theme="light"]) .steps,
+  :root:not([data-theme="light"]) .case-metrics,
+  :root:not([data-theme="light"]) .case-details,
+  :root:not([data-theme="light"]) details{border-color:#514a44!important}
+  :root:not([data-theme="light"]) .case-feature,
+  :root:not([data-theme="light"]) .case-tile{color:#f4f0ea!important}
+  :root:not([data-theme="light"]) .case-body h3,
+  :root:not([data-theme="light"]) .case-tile h3,
+  :root:not([data-theme="light"]) #approach h2,
+  :root:not([data-theme="light"]) #approach h2 em,
+  :root:not([data-theme="light"]) .top h2,
+  :root:not([data-theme="light"]) .top h2 em,
+  :root:not([data-theme="light"]) .steps h3,
+  :root:not([data-theme="light"]) summary{color:#f4f0ea}
+  :root:not([data-theme="light"]) .case-visual.home-visual{color:#171717}
+  :root:not([data-theme="light"]) .steps>div:nth-child(2),
+  :root:not([data-theme="light"]) .steps>div:nth-child(4){color:#171717!important}
+  :root:not([data-theme="light"]) .steps>div:nth-child(2) h3,
+  :root:not([data-theme="light"]) .steps>div:nth-child(2) p,
+  :root:not([data-theme="light"]) .steps>div:nth-child(2) small,
+  :root:not([data-theme="light"]) .steps>div:nth-child(4) h3,
+  :root:not([data-theme="light"]) .steps>div:nth-child(4) p,
+  :root:not([data-theme="light"]) .steps>div:nth-child(4) small{color:#171717!important}
+  :root:not([data-theme="light"]) .case-details>div b{color:#fff!important}
+  :root:not([data-theme="light"]) .case-cta{color:#fff!important}
+  :root:not([data-theme="light"]) .app .mk{color:#fff!important}
+}
